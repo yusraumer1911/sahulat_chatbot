@@ -49,7 +49,7 @@ Menu: `1. Chat / Add booking request`, `2. View booking requests`, `3. Exit`
 - `data/provider_availability.csv` - 3,166 slots, 6-12 Dec 2026
 - `data/sahulat_policies_faq.md` - policy text, FAQ jawab isi se liye gaye hain
 - `booking_requests.csv` - user ki booking requests yahan save hoti hain
-- `summary_report.csv` - har service ke providers ki tadaad aur price range
+
 - `requirements.txt` - sirf `streamlit`, yahi ek package use hua hai
 - `flowchart.png` - project flowchart
 - `TEST_CASES.md` - normal, invalid aur edge test cases
