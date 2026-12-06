@@ -1,9 +1,9 @@
 # Sahulat Chatbot
 
-**FemHack 2026 | AI&DS Basic Batch 16 | BSAI A2 | Roll No. 26F-AI-094**
+**FemHack 2026 | AI&DS Basic Batch 16 | Roll No. AI-898762**
 **Track: Python Tool**
 
-**Live app:** PASTE YOUR STREAMLIT LINK HERE
+**Live app:** https://sahulatchatbot-kwrdujakw98svubwjtjvbh.streamlit.app
 
 ## 5-line plan
 1. Karachi ke user ko service ki price aur apne area ka provider jaldi chahiye.
@@ -22,6 +22,9 @@ Sahulat ek super app hai jahan ghar ki services, health, bills aur tutoring book
 - Booking request: naam, phone (03 se shuru, 11 digits), service, area, date validate karke `booking_requests.csv` mein save, aur saved requests view
 - Error handling: khaali input, unknown sawal, galat phone, file na milna - program crash nahi hota
 - Roman Urdu labels aur keywords (stretch goal) + summary report CSV export (stretch goal)
+- Sidebar navigation with two pages: **Chatbot** and **Data Cleaning & Charts**
+- Data Cleaning & Charts page: cleaning steps, data-quality table per file (rows, columns, missing cells, duplicates), metric cards, and 5 charts computed from the real CSV data - providers by area, average price by service, average rating by service, available slots by date, verified vs not verified - plus cleaned providers preview and CSV download
+- Professional theme: deep teal + cream + orange gradient background, dark teal sidebar, white rounded cards, styled buttons and chat bubbles
 
 ## How to run
 
@@ -39,7 +42,7 @@ Menu: `1. Chat / Add booking request`, `2. View booking requests`, `3. Exit`
 
 ## Files
 - `chatbot.py` - core logic: data load, keyword matching, price, provider search, FAQ, booking save/load
-- `app.py` - Streamlit chat interface + sidebar booking form
+- `app.py` - Streamlit interface: sidebar navigation (Chatbot page with booking form + Data Cleaning & Charts page), professional theme
 - `main.py` - text menu interface, wahi logic use karta hai
 - `data/services.csv` - 17 services, PKR price ranges
 - `data/providers.csv` - 180 providers, areas, ratings, verified
@@ -47,7 +50,10 @@ Menu: `1. Chat / Add booking request`, `2. View booking requests`, `3. Exit`
 - `data/sahulat_policies_faq.md` - policy text, FAQ jawab isi se liye gaye hain
 - `booking_requests.csv` - user ki booking requests yahan save hoti hain
 - `summary_report.csv` - har service ke providers ki tadaad aur price range
-- `flowchart.png`, `TEST_CASES.md`, `sahulat-chatbot-slides.pptx`
+- `requirements.txt` - sirf `streamlit`, yahi ek package use hua hai
+- `flowchart.png` - project flowchart
+- `TEST_CASES.md` - normal, invalid aur edge test cases
+- `sahulat-chatbot-slides.pptx` - 5 presentation slides
 
 ## Dataset
 Sahulat Data Pack (FemHack 2026, synthetic data - koi real log nahi hain).
